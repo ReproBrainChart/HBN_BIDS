@@ -50,5 +50,13 @@
             "Artifact": "The scan includes an artifact that makes it of questionable quality",
             "Pass": "The scan passes QC and should be included in analyses"
         }
+    },
+    "t1_duplicate_qc": {
+        "LongName": "Duplicated T1w QC",
+        "Description": "Exclude if this participant's T1w image is a duplicate of another participant's T1w image (issue from the HBN source files).",
+        "Levels": {
+            "Include": "No issue.",
+            "Exclude": "Duplicated T1w image across different participant IDs; exclude from analyses."
+        }
     }
 }
